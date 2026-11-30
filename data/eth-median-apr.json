@@ -2,59 +2,59 @@
   "schema_version": "2.0.0",
   "metric": "eth_validator_median_apr",
   "unit": "percent_per_year",
-  "end_date": "2026-11-20",
-  "end_epoch": 490388,
+  "end_date": "2026-11-27",
+  "end_epoch": 491963,
   "windows": {
     "7d": {
-      "start_date": "2026-11-13",
-      "start_epoch": 488813,
+      "start_date": "2026-11-20",
+      "start_epoch": 490388,
       "value_pct": 2.09,
       "distribution_pct": {
-        "p10": 2.0795,
-        "p25": 2.0866,
-        "median": 2.0896,
-        "mean": 2.459,
-        "p75": 2.0912,
-        "p90": 2.0919,
-        "p99": 10.7801
+        "p10": 2.0791,
+        "p25": 2.0853,
+        "median": 2.0879,
+        "mean": 2.4523,
+        "p75": 2.0892,
+        "p90": 2.0902,
+        "p99": 10.7829
       },
-      "n_validators": 762411,
-      "n_withdrawal_events": 804288
+      "n_validators": 753444,
+      "n_withdrawal_events": 803840
     },
     "30d": {
-      "start_date": "2026-10-21",
-      "start_epoch": 483638,
+      "start_date": "2026-10-28",
+      "start_epoch": 485213,
       "value_pct": 2.09,
       "distribution_pct": {
-        "p10": 2.0832,
-        "p25": 2.0907,
-        "median": 2.0932,
-        "mean": 2.4436,
-        "p75": 2.0946,
-        "p90": 4.0643,
-        "p99": 7.9122
+        "p10": 2.0804,
+        "p25": 2.0878,
+        "median": 2.0901,
+        "mean": 2.4603,
+        "p75": 2.0915,
+        "p90": 4.0639,
+        "p99": 7.4768
       },
-      "n_validators": 746693,
-      "n_withdrawal_events": 3445376
+      "n_validators": 736402,
+      "n_withdrawal_events": 3445152
     },
     "90d": {
-      "start_date": "2026-08-22",
-      "start_epoch": 470138,
-      "value_pct": 2.11,
+      "start_date": "2026-08-29",
+      "start_epoch": 471713,
+      "value_pct": 2.1,
       "distribution_pct": {
-        "p10": 2.0991,
-        "p25": 2.1053,
-        "median": 2.1074,
-        "mean": 2.5402,
-        "p75": 2.7616,
-        "p90": 3.3922,
-        "p99": 5.3135
+        "p10": 2.0955,
+        "p25": 2.1017,
+        "median": 2.1037,
+        "mean": 2.4766,
+        "p75": 2.759,
+        "p90": 3.3896,
+        "p99": 5.3158
       },
-      "n_validators": 708443,
-      "n_withdrawal_events": 10329904
+      "n_validators": 701618,
+      "n_withdrawal_events": 10330176
     }
   },
-  "computed_at": "2026-11-23T06:03:32Z",
+  "computed_at": "2026-11-30T06:04:29Z",
   "source": {
     "name": "Xatu",
     "operator": "EthPandaOps / Ethereum Foundation",
